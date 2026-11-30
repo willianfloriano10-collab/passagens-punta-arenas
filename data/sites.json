@@ -291,5 +291,64 @@
     "separado": false
    }
   ]
+ },
+ {
+  "checked_at": "2026-11-30",
+  "ida": "2027-10-16",
+  "volta": "2027-10-23",
+  "voos_ida": "LA743 + LA81",
+  "voos_volta": "LA82 + LA740",
+  "opcoes": [
+   {
+    "site": "LATAM",
+    "preco": 2332,
+    "separado": false
+   },
+   {
+    "site": "OurTrip",
+    "preco": 2377,
+    "separado": false
+   },
+   {
+    "site": "Booking.com",
+    "preco": 2392,
+    "separado": false
+   },
+   {
+    "site": "Expedia",
+    "preco": 2410,
+    "separado": false
+   },
+   {
+    "site": "Zupper",
+    "preco": 2438,
+    "separado": false
+   },
+   {
+    "site": "Mytrip",
+    "preco": 2449,
+    "separado": false
+   },
+   {
+    "site": "Gotogate",
+    "preco": 2449,
+    "separado": false
+   },
+   {
+    "site": "Flightnetwork",
+    "preco": 2449,
+    "separado": false
+   },
+   {
+    "site": "ViajaNet",
+    "preco": 2783,
+    "separado": false
+   },
+   {
+    "site": "Decolar",
+    "preco": 2856,
+    "separado": false
+   }
+  ]
  }
 ]
