@@ -1,29 +1,5 @@
 [
  {
-  "visto_em": "2026-11-23",
-  "publicado": "2026-11-23",
-  "titulo": "Black Friday Zarpo! Hotéis e resorts em oferta com cupom de até R$ 1.000 OFF e em até 10x sem juros",
-  "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-zarpo-hoteis-23nov26",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-11-24",
-  "publicado": "2026-11-24",
-  "titulo": "Muito bom! Ganhe até 100.000 milhas bônus ao pedir o cartão LATAM Pass Itaú Mastercard Black ou Platinum",
-  "link": "https://passageirodeprimeira.com/muito-bom-ganhe-ate-100-000-milhas-bonus-ao-pedir-o-cartao-latam-pass-itau-mastercard-black-ou-platinum/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-24",
-  "publicado": "2026-11-24",
-  "titulo": "Portugal! Voos diretos da Latam, Gol ou Azul para Lisboa ou Porto a partir de R$ 3.949 ida e volta",
-  "link": "https://www.melhoresdestinos.com.br/promocao/portugal-voos-diretos-24nov26",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
   "visto_em": "2026-11-25",
   "publicado": "2026-11-25",
   "titulo": "Só hoje! Ganhe 22% OFF utilizando o cupom do PP em reservas de hotéis, carros e pacotes na Azul Viagens",
@@ -478,5 +454,29 @@
   "link": "https://www.melhoresdestinos.com.br/promocao/chile-passagens-aereas-para-santiago-01dez26",
   "tipo": "passagem",
   "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-02",
+  "publicado": "2026-12-01",
+  "titulo": "Hilton Honors e LATAM Pass anunciam parceria e liberam transferência de pontos",
+  "link": "https://passageirodeprimeira.com/hilton-e-latam-pass-anunciam-parceria-e-liberam-conversao-de-pontos-em-milhas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-02",
+  "publicado": "2026-12-01",
+  "titulo": "Ganhe até 1.000 pontos Esfera com o Google Pay; confira como participar",
+  "link": "https://passageirodeprimeira.com/ganhe-ate-1-000-pontos-esfera-google-pay-confira-como-participar/",
+  "tipo": "cartão",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-02",
+  "publicado": "2026-12-01",
+  "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+  "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
  }
 ]
