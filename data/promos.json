@@ -1,53 +1,5 @@
 [
  {
-  "visto_em": "2026-11-26",
-  "publicado": "2026-11-25",
-  "titulo": "5 sugestões de resorts para aproveitar o cupom de 22% OFF na Azul Viagens",
-  "link": "https://passageirodeprimeira.com/5-sugestoes-de-resorts-para-aproveitar-o-cupom-de-22-off-na-azul-viagens/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-26",
-  "publicado": "2026-11-25",
-  "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos dos cartões de crédito",
-  "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-de-credito-4/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-26",
-  "publicado": "2026-11-26",
-  "titulo": "Iberostar na Black: voos + hospedagem na Bahia, Amazônia ou Caribe a partir de R$ 4.519 por pessoa + cupom exclusivo",
-  "link": "https://www.melhoresdestinos.com.br/promocao/iberostar-black-friday-pacotes-bahia-amazonia-caribe-4519",
-  "tipo": "cupom",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-11-27",
-  "publicado": "2026-11-27",
-  "titulo": "Apenas hoje! Esfera oferece 80% de bônus nas transferências para o ConnectMiles",
-  "link": "https://passageirodeprimeira.com/apenas-hoje-esfera-oferece-80-de-bonus-nas-transferencias-para-o-connectmiles/",
-  "tipo": "cartão",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-27",
-  "publicado": "2026-11-27",
-  "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus nas transferências da Esfera",
-  "link": "https://passageirodeprimeira.com/so-hoje-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-da-esfera/",
-  "tipo": "cartão",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-27",
-  "publicado": "2026-11-27",
-  "titulo": "Voe para Lima a partir de 29 mil milhas LATAM Pass + taxas o trecho",
-  "link": "https://passageirodeprimeira.com/voe-lima-a-partir-29-mil-milhas-latam-pass-taxas-trecho/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
   "visto_em": "2026-11-27",
   "publicado": "2026-11-27",
   "titulo": "Trecho de Recife para Barcelona em Executiva a partir de 194 milhas LATAM Pass + taxas",
@@ -477,6 +429,54 @@
   "titulo": "Chile em oferta! Pacotes para Santiago a partir de R$ 2.270 por pessoa com cupom exclusivo de até R$ 500 OFF",
   "link": "https://www.melhoresdestinos.com.br/promocao/chile-em-oferta-pacotes-cupom-04dez26",
   "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Missão LATAM Pass: ganhe 1.500 milhas extras ao realizar transferências bancárias",
+  "link": "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Chile: reserve sua hospedagem com até 41% de desconto na Hoteis.com",
+  "link": "https://passageirodeprimeira.com/chile-reserve-hospedagem-com-ate-41-desconto-hoteis-com/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Azul Viagens oferece cupom de 15% de desconto em reservas de hotéis e carros",
+  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-15-desconto-reservas-hoteis-carros/",
+  "tipo": "cupom",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Ofertas nacionais! Passagens da Azul, Gol e Latam a partir de R$ 259 ida e volta para 61 destinos",
+  "link": "https://www.melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
+  "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Muito bom! Voos Latam para Cabo Frio ou Macaé a partir de R$ 380 ida e volta, na melhor época para curtir Búzios e Arraial do Cabo",
+  "link": "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
+  "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-05",
+  "publicado": "2026-12-04",
+  "titulo": "Porto de Galinhas com tudo! Pacotes com voos mais hotel a partir de R$ 1.093 ida e volta e cupom de desconto",
+  "link": "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
+  "tipo": "cupom",
   "fonte": "melhoresdestinos.com.br"
  }
 ]
