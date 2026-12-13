@@ -2,22 +2,6 @@
  {
   "visto_em": "2026-11-29",
   "publicado": "2026-11-29",
-  "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
-  "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-29",
-  "publicado": "2026-11-28",
-  "titulo": "Azul Viagens oferece cupons de até 30% de desconto em reservas de pacotes, hotéis e carros",
-  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupons-de-ate-25-de-desconto-em-reservas-de-pacotes-hoteis-e-carros/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-11-29",
-  "publicado": "2026-11-29",
   "titulo": "Europa com desconto: cupom de 10% OFF em passagens ITA Airways e voos a partir de R$ 3.766 ida e volta, em 6x sem juros",
   "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-desconto-cupom-black-friday-ita-airways",
   "tipo": "cupom",
@@ -478,5 +462,21 @@
   "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
   "tipo": "passagem",
   "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-13",
+  "publicado": "2026-12-12",
+  "titulo": "Alerta de disponibilidade! Classe Executiva da Delta para o EUA a partir de 162 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/alerta-de-disponibilidade-classe-executiva-da-delta-para-o-eua-a-partir-de-162-mil-milhas-latam-pass-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-13",
+  "publicado": "2026-12-12",
+  "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+  "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
  }
 ]
