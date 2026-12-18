@@ -1,38 +1,6 @@
 [
  {
   "visto_em": "2026-12-01",
-  "publicado": "2026-11-30",
-  "titulo": "Último dia para aproveitar os cupons de até 30% OFF em reservas de pacotes, hotéis e carros na Azul Viagens",
-  "link": "https://passageirodeprimeira.com/ultimo-dia-aproveitar-cupons-ate-30-off-reservas-pacotes-hoteis-carros-azul-viagens/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-01",
-  "publicado": "2026-11-30",
-  "titulo": "LATAM estreia novo avião da Embraer no Brasil. Veja como é por dentro.",
-  "link": "https://passageirodeprimeira.com/latam-embraer-e195-e2-por-dentro/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-01",
-  "publicado": "2026-11-30",
-  "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
-  "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-01",
-  "publicado": "2026-11-30",
-  "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
-  "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-01",
   "publicado": "2026-12-01",
   "titulo": "Baixou! Passagens aéreas para Santiago a partir de R$ 968 ida e volta",
   "link": "https://www.melhoresdestinos.com.br/promocao/chile-passagens-aereas-para-santiago-01dez26",
@@ -477,6 +445,38 @@
   "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
   "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
   "tipo": "cartão",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-18",
+  "publicado": "2026-12-18",
+  "titulo": "LATAM prorroga pontuação turbinada do cartão LATAM Pass Itaú",
+  "link": "https://passageirodeprimeira.com/latam-prorroga-pontuacao-turbinada-do-cartao-latam-pass-itau-2/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-18",
+  "publicado": "2026-12-17",
+  "titulo": "Termina amanhã: Cartão LATAM Pass Itaú oferece anuidade grátis com meta de gastos reduzida e até 40 mil pontos bônus",
+  "link": "https://passageirodeprimeira.com/termina-amanha-cartao-latam-pass-itau-oferece-anuidade-gratis-por-1-ano-com-meta-de-gastos-reduzida-e-ate-40-mil-pontos-bonus-na-adesao/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-18",
+  "publicado": "2026-12-17",
+  "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
+  "link": "https://passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-18",
+  "publicado": "2026-12-17",
+  "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+  "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
+  "tipo": "cupom",
   "fonte": "passageirodeprimeira.com"
  }
 ]
