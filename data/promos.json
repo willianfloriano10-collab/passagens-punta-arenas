@@ -1,21 +1,5 @@
 [
  {
-  "visto_em": "2026-12-02",
-  "publicado": "2026-12-01",
-  "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
-  "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-03",
-  "publicado": "2026-12-03",
-  "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-  "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
   "visto_em": "2026-12-03",
   "publicado": "2026-12-03",
   "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
@@ -477,6 +461,22 @@
   "titulo": "Resgate produtos com pontos Esfera diretamente pelo App Santander",
   "link": "https://passageirodeprimeira.com/resgate-produtos-pontos-esfera-diretamente-app-santander/",
   "tipo": "cartão",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-22",
+  "publicado": "2026-12-21",
+  "titulo": "LATAM anuncia voos diretos de Brasília, Curitiba e Fortaleza para Buenos Aires em 2027",
+  "link": "https://passageirodeprimeira.com/latam-anuncia-voos-diretos-de-brasilia-curitiba-e-fortaleza-para-buenos-aires-em-2027/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-22",
+  "publicado": "2026-12-21",
+  "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+  "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+  "tipo": "cupom",
   "fonte": "passageirodeprimeira.com"
  }
 ]
