@@ -1,61 +1,5 @@
 [
  {
-  "visto_em": "2026-12-03",
-  "publicado": "2026-12-02",
-  "titulo": "Disney e Universal com desconto! Decolar tem cupons de desconto de até R$ 200 nos ingressos para os parques!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/cupom-desconto-disney-universal-02-12-26",
-  "tipo": "cupom",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-03",
-  "publicado": "2026-12-02",
-  "titulo": "Floripa! Decolar tem pacotes de viagem a partir de R$ 628 por pessoa com cupom e em até 12x sem juros!",
-  "link": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-decolar-florianopolis-02-12-26",
-  "tipo": "cupom",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-04",
-  "publicado": "2026-12-03",
-  "titulo": "Voe para Bogotá a partir de 38 mil milhas LATAM Pass + taxas",
-  "link": "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-04",
-  "publicado": "2026-12-03",
-  "titulo": "Latam estreia voos para Cabo Frio, primeiro novo destino com o jato Embraer E195-E2",
-  "link": "https://www.melhoresdestinos.com.br/voos-sp-cabo-frio-latam.html",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-04",
-  "publicado": "2026-12-04",
-  "titulo": "Chile em oferta! Pacotes para Santiago a partir de R$ 2.270 por pessoa com cupom exclusivo de até R$ 500 OFF",
-  "link": "https://www.melhoresdestinos.com.br/promocao/chile-em-oferta-pacotes-cupom-04dez26",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-05",
-  "publicado": "2026-12-04",
-  "titulo": "Missão LATAM Pass: ganhe 1.500 milhas extras ao realizar transferências bancárias",
-  "link": "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-05",
-  "publicado": "2026-12-04",
-  "titulo": "Chile: reserve sua hospedagem com até 41% de desconto na Hoteis.com",
-  "link": "https://passageirodeprimeira.com/chile-reserve-hospedagem-com-ate-41-desconto-hoteis-com/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
   "visto_em": "2026-12-05",
   "publicado": "2026-12-04",
   "titulo": "Azul Viagens oferece cupom de 15% de desconto em reservas de hotéis e carros",
@@ -478,5 +422,61 @@
   "link": "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
   "tipo": "passagem",
   "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-24",
+  "titulo": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
+  "link": "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
+  "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+  "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Novo teto de Pontos Qualificáveis para serviços terrestres do LATAM Pass começa em janeiro",
+  "link": "https://passageirodeprimeira.com/novo-teto-de-pontos-qualificaveis-para-servicos-terrestres-do-latam-pass-comeca-em-janeiro/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Delícia de Natal! Latam repete ação e dará 50 mil fatias de panetone aos passageiros amanhã e sexta",
+  "link": "https://www.melhoresdestinos.com.br/latam-panetone-a-bordo.html",
+  "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
+  "link": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+  "tipo": "cupom",
+  "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-24",
+  "publicado": "2026-12-23",
+  "titulo": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
+  "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+  "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
  }
 ]
