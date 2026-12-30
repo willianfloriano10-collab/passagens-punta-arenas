@@ -1,45 +1,5 @@
 [
  {
-  "visto_em": "2026-12-11",
-  "publicado": "2026-12-10",
-  "titulo": "Azul ou Latam: qual companhia tem o melhor Embraer E195-E2? Veja o comparativo e o meu veredito!",
-  "link": "https://www.melhoresdestinos.com.br/azul-latam-melhor-embraer-e2.html",
-  "tipo": "passagem",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-11",
-  "publicado": "2026-12-10",
-  "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
-  "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
-  "tipo": "cupom",
-  "fonte": "melhoresdestinos.com.br"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
-  "titulo": "Azul Viagens oferece cupom de 10% OFF em pacotes de viagem",
-  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-10-off-pacotes-viagem/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
-  "titulo": "Receba até 40 mil milhas na adesão do Cartão LATAM Pass Itaú",
-  "link": "https://passageirodeprimeira.com/receba-ate-40-mil-milhas-adesao-cartao-latam-pass-itau/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
-  "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
-  "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
   "visto_em": "2026-12-12",
   "publicado": "2026-12-11",
   "titulo": "LATAM Pass oferece cupom de 30% de desconto na Shopee",
@@ -478,5 +438,45 @@
   "link": "https://www.melhoresdestinos.com.br/promocao/pacotes-chile-voos-htel-1466",
   "tipo": "passagem",
   "fonte": "melhoresdestinos.com.br"
+ },
+ {
+  "visto_em": "2026-12-30",
+  "publicado": "2026-12-30",
+  "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-30",
+  "publicado": "2026-12-30",
+  "titulo": "Esfera Restaurantes: mais praticidade, benefícios exclusivos e acúmulo de pontos",
+  "link": "https://passageirodeprimeira.com/esfera-restaurantes-mais-praticidade-beneficios-exclusivos-acumulo-de-pontos/",
+  "tipo": "cartão",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-30",
+  "publicado": "2026-12-30",
+  "titulo": "São Paulo para Lisboa na Classe Executiva a partir de 194 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/sao-paulo-para-lisboa-classe-executiva-a-partir-194-mil-milhas-latam-pass-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-30",
+  "publicado": "2026-12-30",
+  "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
+  "link": "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-30",
+  "publicado": "2026-12-29",
+  "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
  }
 ]
