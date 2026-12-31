@@ -2,30 +2,6 @@
  {
   "visto_em": "2026-12-12",
   "publicado": "2026-12-11",
-  "titulo": "LATAM Pass oferece cupom de 30% de desconto na Shopee",
-  "link": "https://passageirodeprimeira.com/latam-pass-oferece-cupom-de-30-de-desconto-na-shopee/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
-  "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia – CPM a partir de R$ 25,67",
-  "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
-  "tipo": "passagem",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
-  "titulo": "Azul Viagens oferece cupom de 25% de desconto em pacotes de passagens + resorts",
-  "link": "https://passageirodeprimeira.com/azul-viagens-oferece-cupom-25-desconto-pacotes-passagens-resorts/",
-  "tipo": "cupom",
-  "fonte": "passageirodeprimeira.com"
- },
- {
-  "visto_em": "2026-12-12",
-  "publicado": "2026-12-11",
   "titulo": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
   "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
   "tipo": "cupom",
@@ -478,5 +454,29 @@
   "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2/",
   "tipo": "passagem",
   "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-31",
+  "publicado": "2026-12-31",
+  "titulo": "Viaje para Buenos Aires a partir de 21 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/viaje-buenos-aires-a-partir-21-mil-milhas-latam-pass-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-31",
+  "publicado": "2026-12-31",
+  "titulo": "Bora para Orlando? Trecho a partir de 35 mil milhas LATAM Pass + taxas",
+  "link": "https://passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas/",
+  "tipo": "passagem",
+  "fonte": "passageirodeprimeira.com"
+ },
+ {
+  "visto_em": "2026-12-31",
+  "publicado": "2026-12-30",
+  "titulo": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
+  "link": "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+  "tipo": "passagem",
+  "fonte": "melhoresdestinos.com.br"
  }
 ]
